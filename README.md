@@ -1,5 +1,7 @@
 # The Typical Number of Nash Equilibria in Gaussian Bimatrix Games
 
+**Work in progress.** This text is still being revised. The latest version is always in this repository: check here for updates.
+
 Tohid Atashbar. Version 1.1, 17 December 2026. Not yet peer reviewed.
 DOI: https://doi.org/10.5281/zenodo.25341317 (all versions). Version 1.1: https://doi.org/10.5281/zenodo.25344063 . Version 1.0: https://doi.org/10.5281/zenodo.25341318
 
