@@ -1,7 +1,7 @@
 # The Typical Number of Nash Equilibria in Gaussian Bimatrix Games
 
 Tohid Atashbar. Version 1.1, 17 December 2026. Not yet peer reviewed.
-DOI: https://doi.org/10.5281/zenodo.25341317 (all versions). Version 1.0: https://doi.org/10.5281/zenodo.25341318
+DOI: https://doi.org/10.5281/zenodo.25341317 (all versions). Version 1.1: https://doi.org/10.5281/zenodo.25344063 . Version 1.0: https://doi.org/10.5281/zenodo.25341318
 
 Changes from version 1.0: the paper now has the same layout as the author's other papers; the abstract says "We give a computer-assisted proof" instead of "We propose a computer-assisted proof", and the six sentences in the text that called the proof "proposed" are reworded to match. There is no change in the mathematics, the programs or the results.
 
