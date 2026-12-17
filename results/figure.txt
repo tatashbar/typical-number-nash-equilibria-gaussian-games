@@ -1,0 +1,2 @@
+Figure 1. Mean exponent, maximizing fraction, mean at the typical fraction
+0.2816443825   0.3159158943   0.2812750889

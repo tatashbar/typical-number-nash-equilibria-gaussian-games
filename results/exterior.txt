@@ -1,0 +1,8 @@
+support exterior at 0.26 < 0.27701
+support exterior at 0.36 < 0.27701
+threshold exterior at 0.63 < 0.27692
+threshold exterior at 0.98 < 0.27692
+mean strategy exterior at 0.26 < 0.27627
+mean strategy exterior at 0.36 < 0.27627
+projection bound < 0.88
+direction tilt log moment < 0.00875

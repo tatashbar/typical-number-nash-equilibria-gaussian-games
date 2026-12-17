@@ -1,0 +1,20 @@
+checking cover, local radius 0.0049999, rho [0.75596193554645, 0.75596193555783]
+round 1: 4299 boxes, 13471 new calls
+  vertex group at 0
+  vertex group at 1000
+  vertex group at 2000
+  vertex group at 3000
+  vertex group at 4000
+  vertex group at 5000
+  vertex group at 6000
+  vertex group at 7000
+  vertex group at 8000
+  vertex group at 9000
+  vertex group at 10000
+  vertex group at 11000
+  vertex group at 12000
+  vertex group at 13000
+round 2: 5 boxes, 12 new calls
+  vertex group at 0
+vertices 13483, depth 42, accepted 4301, exterior 984, local 62, unresolved 0, largest upper 0.138624510279716
+PASS: global inequality outside local box.

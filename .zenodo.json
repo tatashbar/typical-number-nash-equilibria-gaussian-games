@@ -1,0 +1,62 @@
+{
+  "title": "The Typical Number of Nash Equilibria in Gaussian Bimatrix Games",
+  "upload_type": "publication",
+  "publication_type": "preprint",
+  "publication_date": "2026-12-17",
+  "creators": [
+    {
+      "name": "Atashbar, Tohid",
+      "orcid": "0009-0006-9907-2777"
+    }
+  ],
+  "description": "<p>Let N_n count all Nash equilibria of a two-player game with n actions per player and independent standard Gaussian payoffs. The expected count grows at rate 0.281644... per action. We propose a computer-assisted proof that (1/n) log N_n converges to a deterministic constant s_* in (0.27724911574, 0.27724911592), in probability, in every L^p and almost surely. Three Gaussian integral equations specify the constant. For an equilibrium drawn uniformly after the game is sampled, the analysis also gives a limiting distribution of strategy weights and scores. The implied support fraction is 0.303506..., compared with 0.315916 for the expected count. These values agree with earlier predictions from statistical mechanics. The argument prescribes two projections of each payoff matrix, proves a one-way transfer of high-probability events, and counts exact equilibria in the resulting conditional model. A Gaussian rotation turns a correlation estimate into a high-probability lower bound. A four-variable inequality gives the matching upper bound. We also derive moment bounds for the logarithm and a smoothing result.</p><p><strong>Status.</strong> Version 1.0. Not yet peer reviewed. Proved in the text: the analytic approximation under Gaussian rotation (Lemma 3), the one-way transfer (Theorem 6, with the determinant estimate of Lemma 7), the lower bound under the scalar conditions (Theorem 8), the four-variable sufficient condition for the upper bound (Theorem 9), the error bounds used by the programs, and the deductions of Theorems 1, 2 and 12 from the computer-assisted steps; the moment bounds for log N_n (Theorem 13), the smoothing result (Theorem 15) and Corollary 16 are proved in the text and use the lower bound of Theorem 1. Proved with computer assistance: the scalar solution, its stability factor and the enclosure of s_* (Lemma 4, rs_root.cpp), the pair inequalities (Theorem 5, scalar.cpp), the curvature on a cube around the stationary point (Lemma 10, local.cpp), the cover of the remaining domain (Lemma 11, verify.cpp), the exterior comparisons (exterior.py) and the quadrature nodes (gauss_check.py). Theorems 1, 2 and 12 rest on these computations. Proposition 17 (relative entropy) takes the conditional-mean result of an earlier paper by the author as a hypothesis. The programs and their saved outputs are at https://github.com/tatashbar/typical-number-nash-equilibria-gaussian-games, in the folders code/ and results/; README.md gives the command, run time and supported statement of each program.</p><p><strong>Limits.</strong> Independent standard Gaussian payoffs only; non-Gaussian and correlated payoffs are not covered. The computer-assisted steps are interval computations with directed rounding (GNU MPFR), rational arithmetic and error bounds proved in the text; they are not formal proofs, and they do not check the probabilistic arguments, the symbolic reductions or the error proofs. The margin of the global cover is small (largest bound below 0.138624511, against 0.13862455787). The most delicate analytic points are the uniform determinant estimate along the deformation and the uniformity of the conditional pair estimates as the two copies of the noise become identical. Global uniqueness of the scalar solution is not proved and not needed. The order of the variance of log N_n and the joint law of two equilibria of the same game are open.</p><p><strong>How this work was carried out.</strong> The modeling work in this paper was carried out by the author with the use of two AI systems, Astra 6.3 (OpenAI) and Claude Fable 5.2 (Anthropic), under the author's direction and step-by-step guidance. The author has read the statements of the results and followed the overall structure of the proofs, but has not checked every argument line by line. The line-by-line verification was delegated to a second AI system, Claude Fable 5.2, which checked the arguments separately and corrected them where needed. The author is responsible for the content and for any errors. The results have not yet been peer reviewed.</p><p>The views expressed are those of the author and do not necessarily represent the views of the IMF, its Executive Board, or IMF management.</p><p>Licence: paper, saved outputs and text CC BY 4.0; programs MIT.</p>",
+  "keywords": [
+    "random games",
+    "Nash equilibria",
+    "bimatrix games",
+    "number of equilibria",
+    "quenched complexity",
+    "Gaussian random matrices",
+    "replica-symmetric prediction",
+    "second moment method",
+    "Kac-Rice formula",
+    "computer-assisted proof",
+    "interval arithmetic"
+  ],
+  "related_identifiers": [
+    {
+      "identifier": "10.5281/zenodo.25112191",
+      "relation": "cites",
+      "scheme": "doi"
+    },
+    {
+      "identifier": "10.5281/zenodo.25253442",
+      "relation": "cites",
+      "scheme": "doi"
+    },
+    {
+      "identifier": "10.1016/j.geb.2004.10.008",
+      "relation": "cites",
+      "scheme": "doi"
+    },
+    {
+      "identifier": "10.1111/j.1468-0262.2005.00567.x",
+      "relation": "cites",
+      "scheme": "doi"
+    },
+    {
+      "identifier": "10.1103/PhysRevE.61.2327",
+      "relation": "cites",
+      "scheme": "doi"
+    },
+    {
+      "identifier": "10.1209/epl/i1999-00456-2",
+      "relation": "cites",
+      "scheme": "doi"
+    }
+  ],
+  "access_right": "open",
+  "language": "eng",
+  "license": "cc-by-4.0",
+  "version": "v1.0"
+}
