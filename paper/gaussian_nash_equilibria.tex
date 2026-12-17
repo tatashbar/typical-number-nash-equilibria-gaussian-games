@@ -1,39 +1,22 @@
-\documentclass[11pt,letterpaper]{article}
+\documentclass[11pt]{article}
 \usepackage[T1]{fontenc}
 \usepackage{lmodern}
-\usepackage[margin=0.99in,top=0.98in,bottom=0.98in,headheight=15pt,headsep=17pt,footskip=28pt]{geometry}
+\usepackage[margin=1in]{geometry}
 \usepackage{amsmath,amssymb,amsthm,booktabs,array,xcolor,tikz}
 \PassOptionsToPackage{hyphens}{url}
-\definecolor{navy}{HTML}{152E49}
-\definecolor{teal}{HTML}{00675F}
-\definecolor{slate}{HTML}{43596B}
-\definecolor{clay}{HTML}{9B482A}
-\usepackage[colorlinks=true,linkcolor=teal,citecolor=teal,urlcolor=teal,pdftitle={The Typical Number of Nash Equilibria in Gaussian Bimatrix Games},pdfauthor={Tohid Atashbar},pdfsubject={Random games and probability theory},bookmarksnumbered=true]{hyperref}
+\usepackage[hidelinks,hyperfootnotes=false,pdftitle={The Typical Number of Nash Equilibria in Gaussian Bimatrix Games},pdfauthor={Tohid Atashbar}]{hyperref}
 \DeclareTextCommandDefault{\textasteriskcentered}{\ensuremath{*}}
 \DeclareTextCommandDefault{\textbullet}{\ensuremath{\bullet}}
-% Version, date and status of the claim. Set \checkedprooftrue only when the checks are clean:
-% the abstract then says "We give a computer-assisted proof" instead of "We propose a computer-assisted proof".
-\newcommand{\paperversion}{1.0}
+% Version and date. The switch \ifcheckedproof selects the wording of the claim:
+% with \checkedprooftrue the abstract says "We give a computer-assisted proof" (version 1.1); version 1.0 said "We propose".
+\newcommand{\paperversion}{1.1}
 \newcommand{\paperdate}{17 December 2026}
 \newcommand{\repourl}{https://github.com/tatashbar/typical-number-nash-equilibria-gaussian-games}
 \newif\ifcheckedproof
-\checkedprooffalse
+\checkedprooftrue
 \newcommand{\proofverb}{\ifcheckedproof give\else propose\fi}
-% Running heads, footers and section headings (in place of fancyhdr and titlesec)
 \makeatletter
-\newcommand{\gn@foot}{\sffamily\footnotesize\color{slate}Version \paperversion\quad\textperiodcentered\quad\paperdate\hfil{\bfseries\small\color{navy}\thepage}}
-\def\ps@gnheadings{%
-  \def\@oddhead{\sffamily\footnotesize{\color{navy}THE TYPICAL NUMBER OF NASH EQUILIBRIA}\hfil{\color{slate}T. ATASHBAR}\llap{\color{black}\rule[-3.5pt]{\textwidth}{.35pt}}}%
-  \let\@evenhead\@oddhead
-  \def\@oddfoot{\gn@foot}\let\@evenfoot\@oddfoot}
-\def\ps@opening{\let\@oddhead\@empty\let\@evenhead\@empty
-  \def\@oddfoot{\gn@foot}\let\@evenfoot\@oddfoot}
-\pagestyle{gnheadings}
-\renewcommand\section{\@startsection{section}{1}{\z@}{-16pt\@plus -2pt\@minus -1pt}{6pt}{\sffamily\Large\bfseries\color{navy}}}
-\renewcommand\subsection{\@startsection{subsection}{2}{\z@}{-10pt\@plus -1pt\@minus -1pt}{4pt}{\sffamily\large\bfseries\color{teal}}}
-\renewcommand\paragraph{\@startsection{paragraph}{4}{\z@}{5pt\@plus 1pt}{-5pt}{\normalfont\normalsize\bfseries}}
-\renewcommand\@seccntformat[1]{{\color{teal}\csname the#1\endcsname}\hspace{.65em}}
-\newcommand{\authornote}[1]{\begingroup\renewcommand\thefootnote{\fnsymbol{footnote}}\footnote{#1}\addtocounter{footnote}{-1}\endgroup}
+\renewcommand{\@fnsymbol}[1]{\ensuremath{\ifcase#1\or *\or \dagger\or \ddagger\else\@ctrerr\fi}}
 \makeatother
 \newtheorem{theorem}{Theorem}
 \newtheorem{lemma}[theorem]{Lemma}
@@ -41,34 +24,21 @@
 \newtheorem{proposition}[theorem]{Proposition}
 \newcommand{\doi}[1]{\href{https://doi.org/#1}{\nolinkurl{#1}}}
 \newcommand{\arxiv}[1]{\href{https://arxiv.org/abs/#1}{arXiv\ \nolinkurl{#1}}}
-\setlength{\parskip}{3.6pt plus .5pt minus .5pt}
-\setlength{\parindent}{0pt}
 \setlength{\emergencystretch}{2em}
-\raggedbottom
 \allowdisplaybreaks[2]
 \widowpenalty=7000\clubpenalty=7000
 \setcounter{tocdepth}{1}
 \setcounter{secnumdepth}{2}
+\title{The Typical Number of Nash Equilibria\\ in Gaussian Bimatrix Games}
+\author{Tohid Atashbar\thanks{ORCID 0009-0006-9907-2777. The views expressed in this paper are those of the author and do not necessarily represent the views of the IMF, its Executive Board, or IMF management.}}
+\date{Version v\paperversion, \paperdate}
 \begin{document}
-\thispagestyle{opening}
-{\sffamily\small\bfseries\color{teal}WORKING PAPER\hfill\mdseries\color{slate}\paperdate\par}
-\vspace{5pt}{\color{navy}\hrule height .65pt}
-\vspace{14pt}
-{\fontsize{24}{28}\selectfont\bfseries\color{navy}
-The Typical Number of Nash Equilibria\\
-in Gaussian Bimatrix Games\par}
-\vspace{6pt}
-{\large Tohid Atashbar\authornote{ORCID 0009-0006-9907-2777. The views expressed in this paper are those of the author and do not necessarily represent the views of the IMF, its Executive Board, or IMF management.}\par}
-\vspace{3pt}
-{\small\color{slate}Version \paperversion, \paperdate\par}
-\vspace{12pt}
-\begin{minipage}{\linewidth}
-\small
-{\sffamily\bfseries\color{teal}Abstract\par}
+\maketitle
+\begin{abstract}
 Let $N_n$ count all Nash equilibria of a two-player game with $n$ actions per player and independent standard Gaussian payoffs. The expected count grows at rate $0.281644\ldots$ per action. We \proofverb{} a computer-assisted proof that $n^{-1}\log N_n$ converges to a deterministic constant in $(0.27724911574,0.27724911592)$. Three Gaussian integral equations specify the constant. For an equilibrium drawn uniformly after the game is sampled, the analysis also gives a limiting distribution of strategy weights and scores. The implied support fraction is $0.303506\ldots$, compared with $0.315916$ for the expected count. These values agree with earlier predictions from statistical mechanics. The argument prescribes two projections of each payoff matrix, proves a one-way transfer of high-probability events, and counts exact equilibria in the resulting conditional model. A Gaussian rotation turns a correlation estimate into a high-probability lower bound. A four-variable inequality gives the matching upper bound. We also derive moment bounds for the logarithm and a smoothing result. The paper has not yet been peer reviewed.
-\par\medskip
-\textit{Keywords.} Random games, mixed strategies, Nash equilibria, conditional moments, Gaussian matrices. \par\smallskip\textit{JEL classification.} C72.
-\end{minipage}
+\end{abstract}
+
+\noindent\textit{Keywords.} Random games, mixed strategies, Nash equilibria, conditional moments, Gaussian matrices. \par\smallskip\noindent\textit{JEL classification.} C72.
 
 \section{Introduction}\label{sec:intro}
 
@@ -85,8 +55,7 @@ Convergence holds in probability, in every finite $L^p$ for $p\ge1$, and almost 
 \end{theorem}
 
 \smallskip
-{\small\color{slate}\textit{Status.} Version \paperversion, \paperdate. Not yet peer reviewed. The programs listed in Section~\ref{sec:verif} check the stated numerical inequalities under their arithmetic and analytic assumptions. They do not check the probabilistic arguments, the symbolic reductions or the error proofs (Section~\ref{sec:howdone}).}
-\newpage
+{\small\textit{Status.} Version \paperversion, \paperdate. Not yet peer reviewed. The programs listed in Section~\ref{sec:verif} check the stated numerical inequalities under their arithmetic and analytic assumptions. They do not check the probabilistic arguments, the symbolic reductions or the error proofs (Section~\ref{sec:howdone}).}
 
 \subsection{What a uniformly chosen equilibrium looks like}
 
@@ -120,7 +89,7 @@ The second quantity is available from a first moment calculation. The first requ
 The \emph{annealed} exponent is the rate of the mean count. The \emph{quenched} exponent refers here to the typical normalized logarithm. Since $0\le L_n\le\log 4$ almost surely, convergence in probability to a constant also identifies the limit of $\mathbb E L_n$. A third rate comes from conditioning on the quality vector $\mathcal G_n$, consisting of the row sums of $A$ and column sums of $B$. A fourth describes pairs.
 
 \smallskip
-{\small\renewcommand{\arraystretch}{1.18}
+\noindent{\small\renewcommand{\arraystretch}{1.18}
 \begin{tabular}{@{}p{.394\linewidth}p{.30\linewidth}p{.247\linewidth}@{}}
 \toprule
 Quantity & Asymptotic value or bound & Source\\
@@ -145,13 +114,13 @@ For the second task, Section~\ref{tap:sec} starts with four independent Gaussian
 
 For the lower bound, Section~\ref{sec:sharp} counts exact equilibria after a small change in projection strength. The weights cancel the score densities and most of the Jacobians in a pair integral. An exact centering identity keeps overlaps of order $n^{-1/2}$ from producing exponential errors. At that scale the second moment has a nontrivial limit. Lemma~\ref{lem:rotation} uses the entire limiting correlation function to rule out a positive mass at zero. This is the step from positive probability to high probability.
 
-For the upper bound, Section~\ref{sharp:sec} uses the full projection strength. A scalar constraint on the score vector and a product integral over possible strategies bound the count for every support size. Four real variables remain. Near the proposed maximum a negative Hessian suffices. Outside that neighborhood we bound the objective on a finite collection of boxes, including the interpolation error. The strict inequalities off the maximum also yield Theorem~\ref{th:summaryprofile}.
+For the upper bound, Section~\ref{sharp:sec} uses the full projection strength. A scalar constraint on the score vector and a product integral over possible strategies bound the count for every support size. Four real variables remain. Near the maximum a negative Hessian suffices. Outside that neighborhood we bound the objective on a finite collection of boxes, including the interpolation error. The strict inequalities off the maximum also yield Theorem~\ref{th:summaryprofile}.
 
 \paragraph{Organization.}
 Section~\ref{sec:literature} reviews prior work. Sections~\ref{sec:cert} and \ref{sec:site} give the counting identity, the probability argument and the scalar equations. Sections~\ref{tap:sec}--\ref{sec:selection} establish the transfer and matching bounds and examine a uniformly selected equilibrium. Section~\ref{sec:concentration} proves moment estimates and completes Theorem~\ref{main}. Section~\ref{sec:smoothing} treats smoothing separately. Section~\ref{sec:discussion} discusses the gap between sampling rules, the verification and open questions.
 
 \smallskip
-{\small\renewcommand{\arraystretch}{1.13}
+\noindent{\small\renewcommand{\arraystretch}{1.13}
 \begin{tabular}{@{}p{.26\linewidth}p{.6\linewidth}r@{}}
 \toprule
 Proof step & Main result or calculation & Page\\
@@ -385,24 +354,24 @@ Here $\Phi$ is the standard normal distribution function. We give the short maxi
 \def\attypical{(4.69086,3.16505)}
 \begin{tikzpicture}[x=1cm,y=1cm,font=\sffamily\small]
 \foreach \a/\b in {0/0.276,1.2/0.278,2.4/0.280,3.6/0.282}{
- \draw[slate!22,thin] (0,\a)--(12.6,\a);
- \node[anchor=east,text=slate] at (-.07,\a){\b};
+ \draw[black!20,thin] (0,\a)--(12.6,\a);
+ \node[anchor=east,text=black] at (-.07,\a){\b};
 }
 \foreach \a/\b in {0/0.27,2.8/0.29,5.6/0.31,8.4/0.33,11.2/0.35}{
- \draw[slate] (\a,0)--(\a,-.085);
- \node[anchor=north,text=slate] at (\a,-.11){\b};
+ \draw[black] (\a,0)--(\a,-.085);
+ \node[anchor=north,text=black] at (\a,-.11){\b};
 }
-\node[anchor=west,text=slate] at (0,4.04){Exponential rate};
-\draw[slate] (0,0)--(12.6,0);
-\draw[teal,very thick,line join=round] \meanpath ;
-\draw[clay,densely dashed] \typicalpoint--\attypical;
-\fill[clay] \typicalpoint circle (2.5pt);
-\fill[teal] \maxpoint circle (2.5pt);
-\draw[teal,fill=white,thick] \attypical circle (2.5pt);
-\node[text=teal,anchor=west,font=\sffamily\footnotesize] at (6.63,3.84){Peak of the mean ($p_{\rm pool}\simeq0.3159$)};
-\node[anchor=west,text=navy] at (5.04,.76){Typical game ($p_*\simeq0.3035$)};
-\node[text=teal,align=center,font=\sffamily\footnotesize] at (7.06,2.12){Expected count by support size};
-\node[text=slate] at (6.3,-.85){Support fraction $p=k/n$};
+\node[anchor=west,text=black] at (0,4.04){Exponential rate};
+\draw[black] (0,0)--(12.6,0);
+\draw[black,very thick,line join=round] \meanpath ;
+\draw[black!60,densely dashed] \typicalpoint--\attypical;
+\fill[black] \typicalpoint circle (2.5pt);
+\fill[black] \maxpoint circle (2.5pt);
+\draw[black,fill=white,thick] \attypical circle (2.5pt);
+\node[text=black,anchor=west,font=\sffamily\footnotesize] at (6.63,3.84){Peak of the mean ($p_{\rm pool}\simeq0.3159$)};
+\node[anchor=west,text=black] at (5.04,.76){Typical game ($p_*\simeq0.3035$)};
+\node[text=black,align=center,font=\sffamily\footnotesize] at (7.06,2.12){Expected count by support size};
+\node[text=black] at (6.3,-.85){Support fraction $p=k/n$};
 \end{tikzpicture}
 \caption{\small The curve gives the exponential rate of the expected number of equilibria at a fixed support fraction, from \eqref{eq:pool}. The solid lower point gives the \ifcheckedproof\else proposed \fi typical count rate and support share. At that same fraction the expected count has rate about $0.28128$ (open circle). Restricting the support size alone leaves most of the gap. The figure illustrates the formulas and is independent of the numerical proof.}
 \label{fig:means}
@@ -2494,11 +2463,11 @@ by bounding $N_n$ on that event. Thus games outside a set of ordinary probabilit
 
 \subsection{Verification and limitations}\label{sec:verif}
 
-The scalar check isolates one solution by contraction. The pair check covers a continuum of correlations by interpolation and endpoint estimates. The local curvature and global cover establish a strict bound away from the proposed maximum. No global uniqueness of the scalar solution is required.
+The scalar check isolates one solution by contraction. The pair check covers a continuum of correlations by interpolation and endpoint estimates. The local curvature and global cover establish a strict bound away from the stationary point. No global uniqueness of the scalar solution is required.
 
 \smallskip
-{\small\renewcommand{\arraystretch}{1.15}
-\begin{tabular}{@{}p{.236\linewidth}p{.385\linewidth}p{.328\linewidth}@{}}
+\noindent{\small\renewcommand{\arraystretch}{1.15}
+\begin{tabular}{@{}p{.236\linewidth}p{.385\linewidth}p{.32\linewidth}@{}}
 \toprule
 Program & Mathematical input & Reference run\\
 \midrule

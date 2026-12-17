@@ -1,7 +1,9 @@
 # The Typical Number of Nash Equilibria in Gaussian Bimatrix Games
 
-Tohid Atashbar. Version 1.0, 17 December 2026. Not yet peer reviewed.
+Tohid Atashbar. Version 1.1, 17 December 2026. Not yet peer reviewed.
 DOI: https://doi.org/10.5281/zenodo.25341317 (all versions). Version 1.0: https://doi.org/10.5281/zenodo.25341318
+
+Changes from version 1.0: the paper now has the same layout as the author's other papers; the abstract says "We give a computer-assisted proof" instead of "We propose a computer-assisted proof", and the six sentences in the text that called the proof "proposed" are reworded to match. There is no change in the mathematics, the programs or the results.
 
 **A typical n x n game with independent Gaussian payoffs has e^{(0.277249... + o(1)) n} Nash equilibria, fewer than the mean number e^{0.281644... n}.**
 
@@ -20,7 +22,7 @@ Let N_n be the number of Nash equilibria, mixed ones included, of a two-player g
 
 ## Results and their status
 
-The paper proposes a computer-assisted proof of the following statements. Statement numbers are those of version 1.0.
+The paper gives a computer-assisted proof of the following statements. Statement numbers are those of version 1.1 (the same as in version 1.0).
 
 1. **Theorem 1 (typical count).** (1/n) log N_n converges to a constant s_* with 0.27724911574 < s_* < 0.27724911592, in probability, in every L^p (p >= 1), and almost surely under any coupling of the games across sizes. The constant is given by the solution of three Gaussian integral equations, the independent-payoff case of Berg's replica-symmetric equations. *Status: computer-assisted* (it rests on Lemma 4, Theorem 5, Lemmas 10 and 11 and the exterior comparisons below; the deduction is in the text).
 2. **Theorem 2 (equilibrium selection).** If a game is drawn and then one of its equilibria uniformly, then with high probability all but an exponentially small fraction of the equilibria have support fraction near p_* = 0.30350612..., n times the squared norm of each strategy near q_1 = 5.20492091... and sqrt(n) times each payoff near nu_m = 1.89503035... . The mean count instead is dominated by the support fraction 0.315916... . *Status: computer-assisted.*
@@ -74,7 +76,7 @@ To rerun everything: `bash run_all.sh`. It writes the outputs and the run time o
 
 ## Citation
 
-Tohid Atashbar (2026). The Typical Number of Nash Equilibria in Gaussian Bimatrix Games. Version 1.0, 17 December 2026. Not yet peer reviewed. See also `CITATION.cff`.
+Tohid Atashbar (2026). The Typical Number of Nash Equilibria in Gaussian Bimatrix Games. Version 1.1, 17 December 2026. Not yet peer reviewed. See also `CITATION.cff`.
 
 Earlier papers by the author on the same model: "The Typical Random Game Has Fewer Nash Equilibria Than the Average" (https://doi.org/10.5281/zenodo.25111642, all versions) and "The Second-Moment Exponent of the Number of Nash Equilibria in Random Bimatrix Games Is Attained at a Symmetric Point" (https://doi.org/10.5281/zenodo.25253441, all versions). The present proof uses no certificate from them.
 

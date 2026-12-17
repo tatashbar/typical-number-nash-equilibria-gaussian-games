@@ -6,11 +6,11 @@ authors:
   - family-names: "Atashbar"
     given-names: "Tohid"
     orcid: "https://orcid.org/0009-0006-9907-2777"
-version: "1.0"
+version: "1.1"
 date-released: "2026-12-17"
 license: CC-BY-4.0
 repository-code: "https://github.com/tatashbar/typical-number-nash-equilibria-gaussian-games"
-abstract: "Let N_n count all Nash equilibria of a two-player game with n actions per player and independent standard Gaussian payoffs. The paper proposes a computer-assisted proof that (1/n) log N_n converges to a deterministic constant in (0.27724911574, 0.27724911592), below the growth rate 0.281644... of the mean. Not yet peer reviewed."
+abstract: "Let N_n count all Nash equilibria of a two-player game with n actions per player and independent standard Gaussian payoffs. The paper gives a computer-assisted proof that (1/n) log N_n converges to a deterministic constant in (0.27724911574, 0.27724911592), below the growth rate 0.281644... of the mean. Not yet peer reviewed."
 keywords:
   - random games
   - Nash equilibria
