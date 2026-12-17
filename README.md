@@ -1,6 +1,7 @@
 # The Typical Number of Nash Equilibria in Gaussian Bimatrix Games
 
 Tohid Atashbar. Version 1.0, 17 December 2026. Not yet peer reviewed.
+DOI: https://doi.org/10.5281/zenodo.25341317 (all versions). Version 1.0: https://doi.org/10.5281/zenodo.25341318
 
 **A typical n x n game with independent Gaussian payoffs has e^{(0.277249... + o(1)) n} Nash equilibria, fewer than the mean number e^{0.281644... n}.**
 
