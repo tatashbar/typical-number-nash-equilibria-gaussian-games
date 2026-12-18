@@ -3,7 +3,7 @@
 **Work in progress.** This text is still being revised. The latest version is always in this repository: check here for updates.
 
 Tohid Atashbar. Version 1.2, 17 December 2026. Not yet peer reviewed.
-DOI: https://doi.org/10.5281/zenodo.25341317 (all versions). Version 1.2: TO_FILL . Version 1.1: https://doi.org/10.5281/zenodo.25344063 . Version 1.0: https://doi.org/10.5281/zenodo.25341318
+DOI: https://doi.org/10.5281/zenodo.25341317 (all versions). Version 1.2: https://doi.org/10.5281/zenodo.25363378 . Version 1.1: https://doi.org/10.5281/zenodo.25344063 . Version 1.0: https://doi.org/10.5281/zenodo.25341318
 
 Changes in version 1.2: the abstract and one sentence of the introduction name two related texts by the author, and the section on how the work was carried out names the author's modeling tool, Economic Modeling Studio. There is no change in the mathematics, the programs or the results.
 
