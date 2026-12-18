@@ -2,8 +2,10 @@
 
 **Work in progress.** This text is still being revised. The latest version is always in this repository: check here for updates.
 
-Tohid Atashbar. Version 1.4, 18 December 2026. Not yet peer reviewed.
+Tohid Atashbar. Version 1.5, 18 December 2026. Not yet peer reviewed.
 DOI: https://doi.org/10.5281/zenodo.25341317 (all versions). Version 1.4: https://doi.org/10.5281/zenodo.25370589 . Version 1.3: https://doi.org/10.5281/zenodo.25365414 . Version 1.2: https://doi.org/10.5281/zenodo.25363378 . Version 1.1: https://doi.org/10.5281/zenodo.25344063 . Version 1.0: https://doi.org/10.5281/zenodo.25341318
+
+Changes in version 1.5: the abstract, the introduction and the reference list name a fifth related text by the author, "The Dimension Limit for the Number of Nash Equilibria in Gaussian Bimatrix Games", and cite the current versions of the other four related texts. There is no change in the mathematics, the programs or the results.
 
 Changes in version 1.4: the abstract, the introduction and the reference list name a fourth related text by the author, "The Typical Number of Nash Equilibria in Gaussian Bimatrix Games at Correlation -9/20", and cite version 1.1 of "Finite-Variance Universality for the Typical Number of Nash Equilibria" and version 1.3 of "Payoff Correlation and the Typical Number of Nash Equilibria". There is no change in the mathematics, the programs or the results.
 
@@ -30,7 +32,7 @@ Let N_n be the number of Nash equilibria, mixed ones included, of a two-player g
 
 ## Results and their status
 
-The paper gives a computer-assisted proof of the following statements. Statement numbers are those of version 1.4 (the same as in versions 1.0 to 1.3).
+The paper gives a computer-assisted proof of the following statements. Statement numbers are those of version 1.5 (the same as in versions 1.0 to 1.4).
 
 1. **Theorem 1 (typical count).** (1/n) log N_n converges to a constant s_* with 0.27724911574 < s_* < 0.27724911592, in probability, in every L^p (p >= 1), and almost surely under any coupling of the games across sizes. The constant is given by the solution of three Gaussian integral equations, the independent-payoff case of Berg's replica-symmetric equations. *Status: computer-assisted* (it rests on Lemma 4, Theorem 5, Lemmas 10 and 11 and the exterior comparisons below; the deduction is in the text).
 2. **Theorem 2 (equilibrium selection).** If a game is drawn and then one of its equilibria uniformly, then with high probability all but an exponentially small fraction of the equilibria have support fraction near p_* = 0.30350612..., n times the squared norm of each strategy near q_1 = 5.20492091... and sqrt(n) times each payoff near nu_m = 1.89503035... . The mean count instead is dominated by the support fraction 0.315916... . *Status: computer-assisted.*
@@ -84,11 +86,11 @@ To rerun everything: `bash run_all.sh`. It writes the outputs and the run time o
 
 ## Citation
 
-Tohid Atashbar (2026). The Typical Number of Nash Equilibria in Gaussian Bimatrix Games. Version 1.4, 18 December 2026. Not yet peer reviewed. See also `CITATION.cff`.
+Tohid Atashbar (2026). The Typical Number of Nash Equilibria in Gaussian Bimatrix Games. Version 1.5, 18 December 2026. Not yet peer reviewed. See also `CITATION.cff`.
 
 Earlier papers by the author on the same model: "The Typical Random Game Has Fewer Nash Equilibria Than the Average" (https://doi.org/10.5281/zenodo.25111642, all versions) and "The Second-Moment Exponent of the Number of Nash Equilibria in Random Bimatrix Games Is Attained at a Symmetric Point" (https://doi.org/10.5281/zenodo.25253441, all versions). The present proof uses no certificate from them.
 
-Related texts by the author: "Finite-Variance Universality for the Typical Number of Nash Equilibria" (https://github.com/tatashbar/finite-variance-universality-nash-equilibria , https://doi.org/10.5281/zenodo.25362771, all versions), "Payoff Correlation and the Typical Number of Nash Equilibria" (https://github.com/tatashbar/payoff-correlation-typical-number-nash-equilibria , https://doi.org/10.5281/zenodo.25363143, all versions), "Concentration of the Number of Nash Equilibria in Gaussian Bimatrix Games Across the Full Correlation Range" (https://github.com/tatashbar/concentration-number-nash-equilibria-gaussian-games , https://doi.org/10.5281/zenodo.25365353, all versions) and "The Typical Number of Nash Equilibria in Gaussian Bimatrix Games at Correlation -9/20" (https://github.com/tatashbar/typical-number-nash-equilibria-correlation-minus-9-20 , https://doi.org/10.5281/zenodo.25370097, all versions).
+Related texts by the author: "Finite-Variance Universality for the Typical Number of Nash Equilibria" (https://github.com/tatashbar/finite-variance-universality-nash-equilibria , https://doi.org/10.5281/zenodo.25362771, all versions), "Payoff Correlation and the Typical Number of Nash Equilibria" (https://github.com/tatashbar/payoff-correlation-typical-number-nash-equilibria , https://doi.org/10.5281/zenodo.25363143, all versions), "Concentration of the Number of Nash Equilibria in Gaussian Bimatrix Games Across the Full Correlation Range" (https://github.com/tatashbar/concentration-number-nash-equilibria-gaussian-games , https://doi.org/10.5281/zenodo.25365353, all versions), "The Typical Number of Nash Equilibria in Gaussian Bimatrix Games at Correlation -9/20" (https://github.com/tatashbar/typical-number-nash-equilibria-correlation-minus-9-20 , https://doi.org/10.5281/zenodo.25370097, all versions) and "The Dimension Limit for the Number of Nash Equilibria in Gaussian Bimatrix Games" (https://github.com/tatashbar/dimension-limit-nash-equilibria-gaussian-games , https://doi.org/10.5281/zenodo.25400153, all versions).
 
 ## How this work was carried out
 
