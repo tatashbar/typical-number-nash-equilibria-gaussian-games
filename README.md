@@ -2,8 +2,10 @@
 
 **Work in progress.** This text is still being revised. The latest version is always in this repository: check here for updates.
 
-Tohid Atashbar. Version 1.1, 17 December 2026. Not yet peer reviewed.
-DOI: https://doi.org/10.5281/zenodo.25341317 (all versions). Version 1.1: https://doi.org/10.5281/zenodo.25344063 . Version 1.0: https://doi.org/10.5281/zenodo.25341318
+Tohid Atashbar. Version 1.2, 17 December 2026. Not yet peer reviewed.
+DOI: https://doi.org/10.5281/zenodo.25341317 (all versions). Version 1.2: TO_FILL . Version 1.1: https://doi.org/10.5281/zenodo.25344063 . Version 1.0: https://doi.org/10.5281/zenodo.25341318
+
+Changes in version 1.2: the abstract and one sentence of the introduction name two related texts by the author, and the section on how the work was carried out names the author's modeling tool, Economic Modeling Studio. There is no change in the mathematics, the programs or the results.
 
 Changes from version 1.0: the paper now has the same layout as the author's other papers; the abstract says "We give a computer-assisted proof" instead of "We propose a computer-assisted proof", and the six sentences in the text that called the proof "proposed" are reworded to match. There is no change in the mathematics, the programs or the results.
 
@@ -78,13 +80,15 @@ To rerun everything: `bash run_all.sh`. It writes the outputs and the run time o
 
 ## Citation
 
-Tohid Atashbar (2026). The Typical Number of Nash Equilibria in Gaussian Bimatrix Games. Version 1.1, 17 December 2026. Not yet peer reviewed. See also `CITATION.cff`.
+Tohid Atashbar (2026). The Typical Number of Nash Equilibria in Gaussian Bimatrix Games. Version 1.2, 17 December 2026. Not yet peer reviewed. See also `CITATION.cff`.
 
 Earlier papers by the author on the same model: "The Typical Random Game Has Fewer Nash Equilibria Than the Average" (https://doi.org/10.5281/zenodo.25111642, all versions) and "The Second-Moment Exponent of the Number of Nash Equilibria in Random Bimatrix Games Is Attained at a Symmetric Point" (https://doi.org/10.5281/zenodo.25253441, all versions). The present proof uses no certificate from them.
 
+Related texts by the author: "Finite-Variance Universality for the Typical Number of Nash Equilibria" (https://doi.org/10.5281/zenodo.25362771, all versions) and "Payoff Correlation and the Typical Number of Nash Equilibria" (https://doi.org/10.5281/zenodo.25363143, all versions).
+
 ## How this work was carried out
 
-The modeling work in this paper was carried out by the author with the use of two AI systems, Astra 6.3 (OpenAI) and Claude Fable 5.2 (Anthropic), under the author's direction and step-by-step guidance. See the section of that name in the paper. The author has read the statements of the results and followed the overall structure of the proofs, but has not checked every argument line by line. The line-by-line verification was delegated to a second AI system, Claude Fable 5.2, which checked the arguments separately and corrected them where needed. The author is responsible for the content and for any errors.
+The modeling work in this paper was carried out by the author with the use of two AI systems, Astra 6.3 (OpenAI) and Claude Fable 5.2 (Anthropic), along with his own AI modeling tool, Economic Modeling Studio ("The Studio"), https://github.com/tatashbar/Economic-Modeling-Studio, under the author's direction and step-by-step guidance. See the section of that name in the paper. The author has read the statements of the results and followed the overall structure of the proofs, but has not checked every argument line by line. The line-by-line verification was delegated to a second AI system, Claude Fable 5.2, which checked the arguments separately and corrected them where needed. The author is responsible for the content and for any errors.
 
 The views expressed are those of the author and do not necessarily represent the views of the IMF, its Executive Board, or IMF management.
 
