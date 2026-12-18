@@ -3,7 +3,7 @@
 **Work in progress.** This text is still being revised. The latest version is always in this repository: check here for updates.
 
 Tohid Atashbar. Version 1.4, 18 December 2026. Not yet peer reviewed.
-DOI: https://doi.org/10.5281/zenodo.25341317 (all versions). Version 1.3: https://doi.org/10.5281/zenodo.25365414 . Version 1.2: https://doi.org/10.5281/zenodo.25363378 . Version 1.1: https://doi.org/10.5281/zenodo.25344063 . Version 1.0: https://doi.org/10.5281/zenodo.25341318
+DOI: https://doi.org/10.5281/zenodo.25341317 (all versions). Version 1.4: https://doi.org/10.5281/zenodo.25370589 . Version 1.3: https://doi.org/10.5281/zenodo.25365414 . Version 1.2: https://doi.org/10.5281/zenodo.25363378 . Version 1.1: https://doi.org/10.5281/zenodo.25344063 . Version 1.0: https://doi.org/10.5281/zenodo.25341318
 
 Changes in version 1.4: the abstract, the introduction and the reference list name a fourth related text by the author, "The Typical Number of Nash Equilibria in Gaussian Bimatrix Games at Correlation -9/20", and cite version 1.1 of "Finite-Variance Universality for the Typical Number of Nash Equilibria" and version 1.3 of "Payoff Correlation and the Typical Number of Nash Equilibria". There is no change in the mathematics, the programs or the results.
 
