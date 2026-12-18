@@ -3,7 +3,7 @@
 **Work in progress.** This text is still being revised. The latest version is always in this repository: check here for updates.
 
 Tohid Atashbar. Version 1.5, 18 December 2026. Not yet peer reviewed.
-DOI: https://doi.org/10.5281/zenodo.25341317 (all versions). Version 1.4: https://doi.org/10.5281/zenodo.25370589 . Version 1.3: https://doi.org/10.5281/zenodo.25365414 . Version 1.2: https://doi.org/10.5281/zenodo.25363378 . Version 1.1: https://doi.org/10.5281/zenodo.25344063 . Version 1.0: https://doi.org/10.5281/zenodo.25341318
+DOI: https://doi.org/10.5281/zenodo.25341317 (all versions). Version 1.5: https://doi.org/10.5281/zenodo.25400956 . Version 1.4: https://doi.org/10.5281/zenodo.25370589 . Version 1.3: https://doi.org/10.5281/zenodo.25365414 . Version 1.2: https://doi.org/10.5281/zenodo.25363378 . Version 1.1: https://doi.org/10.5281/zenodo.25344063 . Version 1.0: https://doi.org/10.5281/zenodo.25341318
 
 Changes in version 1.5: the abstract, the introduction and the reference list name a fifth related text by the author, "The Dimension Limit for the Number of Nash Equilibria in Gaussian Bimatrix Games", and cite the current versions of the other four related texts. There is no change in the mathematics, the programs or the results.
 
