@@ -84,9 +84,9 @@ To rerun everything: `bash run_all.sh`. It writes the outputs and the run time o
 - Proposition 17 takes the conditional-mean result of the earlier paper as a hypothesis.
 - The results have not yet been peer reviewed.
 
-## Citation
+## How to cite
 
-Tohid Atashbar (2026). The Typical Number of Nash Equilibria in Gaussian Bimatrix Games. Version 1.5, 18 December 2026. Not yet peer reviewed. See also `CITATION.cff`.
+Atashbar, T. (2026). *The Typical Number of Nash Equilibria in Gaussian Bimatrix Games.* Version 1.5, 18 December 2026. https://doi.org/10.5281/zenodo.25341317 (all versions); https://github.com/tatashbar/typical-number-nash-equilibria-gaussian-games. See `CITATION.cff`.
 
 Earlier papers by the author on the same model: "The Typical Random Game Has Fewer Nash Equilibria Than the Average" (https://doi.org/10.5281/zenodo.25111642, all versions) and "The Second-Moment Exponent of the Number of Nash Equilibria in Random Bimatrix Games Is Attained at a Symmetric Point" (https://doi.org/10.5281/zenodo.25253441, all versions). The present proof uses no certificate from them.
 
